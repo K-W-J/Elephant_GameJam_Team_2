@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6449924998847305945
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5430163984525778122}
+  - component: {fileID: 7308633266867393823}
+  m_Layer: 0
+  m_Name: UnitManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5430163984525778122
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6449924998847305945}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7308633266867393823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6449924998847305945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b479277531f14f85ab39c8721176c095, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxUnitUpgrade: {fileID: 11400000, guid: c1a0a35d596c1f24d8dcae601006c530, type: 2}
+  unitSpawnDataList:
+  - name: "\uC218\uD655\uAE30"
+    description: "\uAC00\uC7A5 \uAE30\uBCF8\uC801\uC73C\uB85C \uB18D\uC7A5\uC744
+      \uC218\uD655\uD558\uB294 \uC720\uB2DB\uC785\uB2C8\uB2E4."
+    icon: {fileID: 1916185268, guid: b8fa18519bc776e4f91a11df8f62f01b, type: 3}
+    unitPrefab: {fileID: 5632761645714565098, guid: 5d7bc538f3476534881b3312f4a11e17, type: 3}
+    unitUpgrade: {fileID: 11400000, guid: cb730b32fdf61424a889b75efac02243, type: 2}
+    isUnlocked: 1
+    unitType: 1
+    unitPartType: 1
+    moveSpeed: 1
+    power: 1
+  - name: "\uACBD\uC791\uAE30"
+    description: "\uAC00\uC7A5 \uAE30\uBCF8\uC801\uC73C\uB85C \uB18D\uC7A5\uC744
+      \uACBD\uC791\uD558\uB294 \uC720\uB2DB\uC785\uB2C8\uB2E4."
+    icon: {fileID: -3154150011874791226, guid: b8fa18519bc776e4f91a11df8f62f01b, type: 3}
+    unitPrefab: {fileID: 7447951455525573571, guid: 00d2382c63a76004abfcbbfa812a6878, type: 3}
+    unitUpgrade: {fileID: 11400000, guid: 7290772fad640434ab93c09c372977c1, type: 2}
+    isUnlocked: 1
+    unitType: 0
+    unitPartType: 0
+    moveSpeed: 1
+    power: 1
+  - name: "\uC5F0\uAF43"
+    description: "\uC0AC\uBC29\uC73C\uB85C \uAF43\uC78E\uC744 \uBC1C\uC0AC\uD558\uBA70,
+      \uAF43\uC78E\uC5D0 \uB2FF\uC740 \uB18D\uC7A5\uC744 \uACBD\uC791\uD569\uB2C8\uB2E4."
+    icon: {fileID: 5540668397679465389, guid: e7648be761f76bf44901b2118fb0d8fb, type: 3}
+    unitPrefab: {fileID: 4126740972327952580, guid: 93c098819abdb1143a67e9d5a748dca7, type: 3}
+    unitUpgrade: {fileID: 11400000, guid: 2a3bfc67eb67c8649a59ac6daa7facca, type: 2}
+    isUnlocked: 0
+    unitType: 2
+    unitPartType: 0
+    moveSpeed: 1.2
+    power: 1
+  - name: "\uC218\uD655\uC774\uB2ED"
+    description: "\uBCF4\uACE0\uC788\uB294 \uBC29\uD5A5\uC73C\uB85C \uB2EC\uAC40\uC744
+      \uBC1C\uC0AC\uD569\uB2C8\uB2E4. \uB2EC\uAC40\uC740 \uBCBD\uC5D0 \uB2FF\uC744
+      \uB54C \uB9C8\uB2E4 \uD295\uAE30\uBA70, \uB2EC\uAC40\uC5D0 \uB2FF\uC740 \uB18D\uC7A5\uC744
+      \uC218\uD655\uD569\uB2C8\uB2E4."
+    icon: {fileID: -1642514149361250337, guid: d34e362ee7fcbd34d92cb42f07bd1941, type: 3}
+    unitPrefab: {fileID: 7222836621341946402, guid: b9ec3a15877395146b1a1883db6a302f, type: 3}
+    unitUpgrade: {fileID: 11400000, guid: 40f4d9154fe6df94ca81946c821ed582, type: 2}
+    isUnlocked: 0
+    unitType: 3
+    unitPartType: 1
+    moveSpeed: 0.6
+    power: 1
+  - name: "\uC0AC\uACFC"
+    description: "\uC77C\uC815 \uBC94\uC704 \uB0B4 \uC720\uB2DB\uC758 \uC774\uB3D9\uC18D\uB3C4\uB97C
+      \uC7A0\uC2DC \uC99D\uAC00\uC2DC\uD0B5\uB2C8\uB2E4."
+    icon: {fileID: -8344449698215653345, guid: d34e362ee7fcbd34d92cb42f07bd1941, type: 3}
+    unitPrefab: {fileID: 4608804768282249912, guid: 4a2815164c0c15748ad59ce2bdece7b4, type: 3}
+    unitUpgrade: {fileID: 11400000, guid: 580a9edbbac70984e863af3ac2b91eda, type: 2}
+    isUnlocked: 0
+    unitType: 4
+    unitPartType: 0
+    moveSpeed: 0.8
+    power: 1
+  - name: "\uAC1C\uCC99\uC790"
+    description: "\uBD80\uB52A\uD78C \uB18D\uC7A5\uC744 \uC218\uD655\uD558\uBA70,
+      \uC218\uD655\uD558\uC600\uC744 \uB54C \uD295\uAE30\uC9C0 \uC54A\uACE0 \uC55E\uC73C\uB85C
+      \uB098\uC544\uAC11\uB2C8\uB2E4."
+    icon: {fileID: 1860401275, guid: b8fa18519bc776e4f91a11df8f62f01b, type: 3}
+    unitPrefab: {fileID: 3508382448591874196, guid: 8295f1c084b084745abdb7659ad4cf06, type: 3}
+    unitUpgrade: {fileID: 11400000, guid: ccb1669e095af684caf39b901cd3eced, type: 2}
+    isUnlocked: 0
+    unitType: 5
+    unitPartType: 1
+    moveSpeed: 1
+    power: 1
+  bossPrefab: {fileID: 6806580014848424999, guid: 88da8ea5f837e1740bd4aac7487a420d, type: 3}
+  bossHpList: 320000006400000096000000c800000018010000
+  OnUnlockUnitEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: GH.Handlers.MainHuds.UnitUI, Assembly-CSharp
+        m_MethodName: AddNewUnit
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnGameClearEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: GH.Handlers.EndingUI, Assembly-CSharp
+        m_MethodName: ShowEnding
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  testUnitType: 3

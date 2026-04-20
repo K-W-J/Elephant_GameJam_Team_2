@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7158432a801f4c98af73ce8d595646c4, type: 3}
+  m_Name: FlowerUnitUpgrade
+  m_EditorClassIdentifier: 
+  upgradeName: "\uD769\uB0A0\uB9AC\uB294 \uAF43\uC78E"
+  description: "\uAF43\uC774 \uB354 \uB9CE\uC740 \uAF43\uC78E\uC744 \uBC1C\uC0AC\uD569\uB2C8\uB2E4."
+  icon: {fileID: 5540668397679465389, guid: e7648be761f76bf44901b2118fb0d8fb, type: 3}
+  maxLevel: 3
+  currentLevel: 0
+  isUnlocked: 0
+  isStartAtUnlock: 0

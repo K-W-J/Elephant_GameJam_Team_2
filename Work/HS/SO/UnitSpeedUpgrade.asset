@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7158432a801f4c98af73ce8d595646c4, type: 3}
+  m_Name: UnitSpeedUpgrade
+  m_EditorClassIdentifier: 
+  upgradeName: "\uB178\uB3D9 \uCC29\uCDE8 \uAE30\uC5C5"
+  description: "\uAC8C\uC784 \uB0B4\uC5D0 \uC788\uB294 \uC720\uB2DB \uC804\uCCB4\uC758
+    \uC774\uB3D9\uC18D\uB3C4\uAC00 \uC99D\uAC00\uD569\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: 1241be7ba5d3daf4abf71bc1b139894d, type: 3}
+  maxLevel: 3
+  currentLevel: 0

@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5293732214527998586
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8900010816060868851}
+  - component: {fileID: 2710290899769734549}
+  - component: {fileID: 4219402566209916678}
+  m_Layer: 0
+  m_Name: UpgradeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8900010816060868851
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5293732214527998586}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2710290899769734549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5293732214527998586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88868020c102473692ac6a397ffbf102, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  upgradeDataList:
+  - {fileID: 11400000, guid: 580a9edbbac70984e863af3ac2b91eda, type: 2}
+  - {fileID: 11400000, guid: 40f4d9154fe6df94ca81946c821ed582, type: 2}
+  - {fileID: 11400000, guid: 2a3bfc67eb67c8649a59ac6daa7facca, type: 2}
+  - {fileID: 11400000, guid: cb730b32fdf61424a889b75efac02243, type: 2}
+  - {fileID: 11400000, guid: c1a0a35d596c1f24d8dcae601006c530, type: 2}
+  - {fileID: 11400000, guid: ccb1669e095af684caf39b901cd3eced, type: 2}
+  - {fileID: 11400000, guid: 7290772fad640434ab93c09c372977c1, type: 2}
+  - {fileID: 11400000, guid: 6d1d11c7edfb1f14ea293d28f1b8f48b, type: 2}
+  - {fileID: 11400000, guid: 38815709a7470224ea7d5e3ed781a714, type: 2}
+  - {fileID: 11400000, guid: 39cbdf46ad83a9c4c9b0fcac12600f4b, type: 2}
+  - {fileID: 11400000, guid: d6296bbcb7d97214ea1e1709653de36e, type: 2}
+  - {fileID: 11400000, guid: 39a4dc6e29654ce49b7ee4adcc5cd642, type: 2}
+  - {fileID: 11400000, guid: e5d18184d4cc0664ca345a48bc2cd332, type: 2}
+--- !u!114 &4219402566209916678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5293732214527998586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c68b2f06f5412e4b9b13529f96e383c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  upgradeDataSO: {fileID: 11400000, guid: 7290772fad640434ab93c09c372977c1, type: 2}
